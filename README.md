@@ -1,5 +1,3 @@
-## Title of the Project
-
 # Real-Time SOS-Based Emergency Patient Transport and Hospital Coordination System
 
 ResQRoute is a real-time SOS-based emergency patient transport system designed to connect ambulances with suitable hospitals based on patient medical conditions, specialist availability, ICU facilities, and hospital resources. The system helps ambulance personnel identify and coordinate with the most appropriate hospital during medical emergencies, reducing delays in emergency patient transportation and improving access to timely medical care.
