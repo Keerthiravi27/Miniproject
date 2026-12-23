@@ -140,8 +140,11 @@ ResQRoute serves as a foundation for future developments in smart healthcare sys
 ## Articles published / References
 
 [1]A. J. Caicedo Rolón, and L. Rivera Cadavid, “Hospital selection in emergency medical service systems: A literature review”, Revista Gerencia y Políticas de Salud, 2021. doi: 10.11144/Javeriana.rgps20.hsem.
+
 [2] ABC transporter is developed to transport a patient requiring medical attention to a hospital in a timely fashion without causing delay in treatment.Patients needing medical care are taken by an ABC transporter to the hospital to be cared for within the shortest time.
+
 [3] S.-N. Shetab-Boushehri, P. Rajabi and R. Mahmoudi, “Using recurrent traffic congestion and event variability for modelling location–allocation of the emergency medical service stations and routing the ambulances: A real case study,” vol. 2 of Healthcare Analytics, Art. no. 100048, Nov. 2022, doi: 10.1016/j.health.2022.100048.
+
 [4] 515-526, G. Allon, S. Deo, and W. Lin, “The impact of size and occupancy of hospital on the extent of ambulance diversion: Theory and evidence,” Operations Research, vol. 61, no. 3, pp. 515-526. 544–562, 2013, doi: 10.1287/opre.2013.1176.
 
 
